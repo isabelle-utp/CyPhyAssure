@@ -65,3 +65,6 @@
 [submodule "mirror-afp-2025-2"]
 	path = mirror-afp-2025-2
 	url = https://github.com/isabelle-utp/mirror-afp-2025-2
+[submodule "Ax_CyPhyCircus"]
+	path = Ax_CyPhyCircus
+	url = https://github.com/isabelle-utp/Ax_CyPhyCircus
