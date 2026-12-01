@@ -53,9 +53,6 @@
 [submodule "UTP-Reactive"]
 	path = UTP-Reactive
 	url = https://github.com/isabelle-utp/UTP-Reactive
-[submodule "mirror-afp-2025"]
-	path = mirror-afp-2025
-	url = https://github.com/isabelle-utp/mirror-afp-2025
 [submodule "UTP-Reactive-Designs"]
 	path = UTP-Reactive-Designs
 	url = https://github.com/isabelle-utp/UTP-Reactive-Designs
@@ -65,3 +62,6 @@
 [submodule "CyPhyCircus_Toolkit"]
 	path = CyPhyCircus_Toolkit
 	url = https://github.com/isabelle-utp/CyPhyCircus_Toolkit
+[submodule "mirror-afp-2025-2"]
+	path = mirror-afp-2025-2
+	url = https://github.com/isabelle-utp/mirror-afp-2025-2
